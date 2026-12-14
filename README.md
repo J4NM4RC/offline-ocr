@@ -1,7 +1,6 @@
 # Offline OCR
 
-This application was developed to address a recurring problem I encounter during webinars: capturing screenshots of the presenter's slides for later review, then manually retyping their content into notes. Offline OCR allows the user to select any region of the screen, or open a saved image, and receive editable text within seconds. The project was built with the assistance of Claude as a hands-on exercise in understanding how a desktop application is structured, from screen capture and image preprocessing to running Tesseract and building the PySide6 interface. After completing it, I discovered that Windows includes a built-in OCR feature, which taught me to verify whether an existing solution is available before building one from scratch. I chose to keep the project because of the technical understanding it provided.
-Everything runs **locally**: no cloud OCR, no AI services, no network requests, no telemetry, no update checks. It has been tested on Windows only.
+A desktop application, developed with the assistance of Claude, that extracts text from images and selected screen regions. Everything runs **locally**: no cloud OCR, no AI services, no network requests, no telemetry, no update checks.
 
 Stack: Python 3, PySide6, Tesseract OCR (local program), Pillow + OpenCV, MSS, PyInstaller.
 
