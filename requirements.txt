@@ -1,0 +1,9 @@
+# Runtime dependencies (tested together on Python 3.12).
+# opencv-python-HEADLESS is deliberate: the regular opencv-python wheel ships its own
+# Qt plugins which clash with PySide6.
+PySide6-Essentials==6.12.0
+Pillow==12.1.1
+opencv-python-headless==4.13.0.92
+numpy==2.4.4
+mss==10.2.0
+pynput==1.8.2
